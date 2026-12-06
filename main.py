@@ -6,7 +6,7 @@ Writes the entry text to /output/entry.txt when run.
 
 import os
 
-LINE = "$44,150. Bitcoin steadies after the $40,832 washout: leverage is flushed and shorts cover into the Dec 7 close, with the bounce stalling under $45,000."
+LINE = "$44,150. Bitcoin steadies after the $40,832 washout: the leverage flush is done, shorts cover into the Dec 7 close, and the bounce stalls just under $45,000 resistance."
 
 
 def main():

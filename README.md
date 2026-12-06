@@ -7,7 +7,7 @@
 One exact Bitcoin price call for the Binance BTC/USDT daily close on 7 December, plus one sentence of reasoning.
 
 ```
-$44,150. Bitcoin steadies after the $40,832 washout: leverage is flushed and shorts cover into the Dec 7 close, with the bounce stalling under $45,000.
+$44,150. Bitcoin steadies after the $40,832 washout: the leverage flush is done, shorts cover into the Dec 7 close, and the bounce stalls just under $45,000 resistance.
 ```
 
 ## Run it
